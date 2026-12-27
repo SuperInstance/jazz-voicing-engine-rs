@@ -1,0 +1,20 @@
+[package]
+name = "jazz-voicing-engine"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Jazz piano voicing generator with voice leading, comping patterns, and walking bass lines — Rust port of SuperInstance/jazz-voicing-engine"
+license = "MIT"
+repository = "https://github.com/SuperInstance/jazz-voicing-engine-rs"
+homepage = "https://github.com/SuperInstance/jazz-voicing-engine-rs"
+documentation = "https://docs.rs/jazz-voicing-engine"
+readme = "README.md"
+keywords = ["jazz", "music-theory", "midi", "voicing", "harmony"]
+categories = ["multimedia::audio", "algorithms"]
+exclude = [".github/**"]
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
