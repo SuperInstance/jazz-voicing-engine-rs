@@ -148,10 +148,14 @@ impl WalkingBassGenerator {
             let pitch = if beat == 0 || current_pitch.is_none() {
                 in_bass_range(chord.root as i32, BASS_REGISTER.0 + 12)
             } else if beat_in_chord == 0 {
-                in_bass_range(chord.root as i32, current_pitch.unwrap())
+                // current_pitch is Some here (None took the first branch).
+                in_bass_range(
+                    chord.root as i32,
+                    current_pitch.unwrap_or(BASS_REGISTER.0 + 12),
+                )
             } else if beat_in_chord == 1 {
                 let tones = chord_tones(chord);
-                let cur = current_pitch.unwrap();
+                let cur = current_pitch.unwrap_or(BASS_REGISTER.0 + 12);
                 // Python's min() keeps the first of equal minima.
                 tones
                     .iter()

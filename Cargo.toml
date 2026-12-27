@@ -1,6 +1,6 @@
 [package]
 name = "jazz-voicing-engine"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 rust-version = "1.70"
 description = "Jazz piano voicing generator with voice leading, comping patterns, and walking bass lines — Rust port of SuperInstance/jazz-voicing-engine"

@@ -317,7 +317,7 @@ impl ChordSymbol {
         self.quality
             .intervals()
             .iter()
-            .find(|iv| matches!(iv, 6 | 7 | 8))
+            .find(|iv| matches!(iv, 6..=8))
             .map(|iv| (self.root + iv) % 12)
     }
 }

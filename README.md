@@ -142,6 +142,15 @@ fast enough to re-voice on every keystroke or inside a real-time
 MIDI pipeline, with no interpreter and no GIL. Pairs naturally with
 the `swmidi` / tensor-midi crates.
 
+## Limitations
+
+Rule-based generation: voicings, comping patterns, and walking bass lines
+follow the encoded rules and the chord qualities/patterns implemented here —
+this is not a performer and makes no claim to musical judgement. Output is
+note data (MIDI), not audio synthesis. Parity is tested against the Python
+original for the behaviours covered by the test suite; repertoire outside
+those qualities and patterns is out of scope until implemented and tested.
+
 ## Related
 
 - [jazz-voicing-engine](https://github.com/SuperInstance/jazz-voicing-engine) — the Python original
