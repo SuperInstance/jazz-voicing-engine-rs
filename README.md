@@ -151,6 +151,18 @@ note data (MIDI), not audio synthesis. Parity is tested against the Python
 original for the behaviours covered by the test suite; repertoire outside
 those qualities and patterns is out of scope until implemented and tested.
 
+## References
+
+- Levine, M. (1995). *The Jazz Piano Book.* Sher Music. (Rootless voicings,
+  guide tones, drop-2.)
+- Rawlins, R. & Bahha, N. E. (2005). *Jazzology.* Hal Leonard. (Chord-symbol
+  conventions the parser follows.)
+- Matsumoto, M. & Nishimura, T. (1998). Mersenne Twister. *ACM Trans.
+  Modeling and Computer Simulation* 8(1), 3–30. (The RNG reimplemented for
+  CPython-seed parity.)
+- The MIDI Manufacturers Association (1996). *Standard MIDI Files 1.0.*
+  (The .mid format written directly.)
+
 ## Related
 
 - [jazz-voicing-engine](https://github.com/SuperInstance/jazz-voicing-engine) — the Python original

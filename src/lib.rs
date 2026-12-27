@@ -25,6 +25,7 @@
 //! assert_eq!(voicings[1].pitches, vec![63, 65, 69, 69]); // minimal movement
 //! ```
 
+#![doc = include_str!("../README.md")]
 pub mod chord;
 pub mod comping;
 pub mod generator;
